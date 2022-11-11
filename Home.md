@@ -1,4 +1,4 @@
-Welcome to the code-quality wiki!
+Welcome to the Code Quality wiki!
 
 ##### Table of Contents  
 [How to set up Code Sniffer for PHPStorm with Lando
