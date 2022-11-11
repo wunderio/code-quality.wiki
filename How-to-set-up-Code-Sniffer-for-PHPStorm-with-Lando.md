@@ -1,4 +1,6 @@
-Install Code Quality tool https://github.com/wunderio/code-quality#installation (minimum version 2.2.1). [2.2.1](https://github.com/wunderio/code-quality/releases/tag/2.2.1) includes a ruleset called **WunderAll** which groups together **WunderDrupal** and **WunderSecurity** rulesets. This is needed because in PHPStorm it’s not possible to choose multiple rules.
+**PS. This setup was written by using PhpStorm 2022.2.3, Lando 3.6.4, Ubuntu 20.04.5 LTS. Give feedback if you got it working with some other setup.**
+
+First install Code Quality tool https://github.com/wunderio/code-quality#installation (minimum version 2.2.1). [2.2.1](https://github.com/wunderio/code-quality/releases/tag/2.2.1) includes a ruleset called **WunderAll** which groups together **WunderDrupal** and **WunderSecurity** rulesets. This is needed because in PHPStorm it’s not possible to choose multiple rules.
 
 Start your Lando project
 
